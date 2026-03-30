@@ -1,0 +1,7 @@
+# Ignore compiled class files and build output
+out/
+**/*.class
+# IDE files
+.idea/
+.vscode/
+*.iml
